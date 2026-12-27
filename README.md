@@ -50,19 +50,19 @@ The **Critical Event Management (CEM)** software market is valued at approximate
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   **Open-source AIOps and alert management platform**—correlates, deduplicates, and automates incident workflows across monitoring tools (Datadog, Prometheus, Sentry, PagerDuty) with a single-pane-of-glass UI and bi-directional integrations. **Best for:** DevOps and SRE teams wanting an open-source, AI-assisted alert and incident command center.
 
-- **[Traccar](https://github.com/traccar/traccar)** [![GitHub stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
+- **[Traccar](https://github.com/traccar/traccar)** [![GitHub_Stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
   **Open-source GPS tracking and fleet situational awareness system**—supports 200+ GPS protocols and 2,000+ hardware models with real-time live tracking, geofencing, driver behavior alerts, and detailed operational reporting. **Best for:** fleet operators and field-operations teams needing self-hosted real-time location intelligence.
 
-- **[Netflix Dispatch](https://github.com/Netflix/dispatch)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/dispatch?style=social&color=white)](https://github.com/Netflix/dispatch/stargazers)  
+- **[Netflix Dispatch](https://github.com/Netflix/dispatch)** [![GitHub_Stars](https://img.shields.io/github/stars/Netflix/dispatch?style=social&color=white)](https://github.com/Netflix/dispatch/stargazers)  
   **Open-source crisis and incident management orchestration framework**—automates incident declaration, war-room creation (Slack, Zoom, Google Docs, Jira), role assignment, and post-incident review tracking. **Best for:** security and engineering teams wanting automated, structured incident coordination at scale.
 
-- **[Alerta](https://github.com/alerta/alerta)** [![GitHub stars](https://img.shields.io/github/stars/alerta/alerta?style=social&color=white)](https://github.com/alerta/alerta/stargazers)  
+- **[Alerta](https://github.com/alerta/alerta)** [![GitHub_Stars](https://img.shields.io/github/stars/alerta/alerta?style=social&color=white)](https://github.com/alerta/alerta/stargazers)  
   **Open-source monitoring and alert consolidation system**—aggregates, deduplicates, and visualizes alerts from multiple sources in a unified command console with REST API, webhooks, and plugin support. **Best for:** operations centers needing a lightweight, centralized alert dashboard.
 
-- **[Versus Incident](https://github.com/VersusControl/versus-incident)** [![GitHub stars](https://img.shields.io/github/stars/VersusControl/versus-incident?style=social&color=white)](https://github.com/VersusControl/versus-incident/stargazers)  
+- **[Versus Incident](https://github.com/VersusControl/versus-incident)** [![GitHub_Stars](https://img.shields.io/github/stars/VersusControl/versus-incident?style=social&color=white)](https://github.com/VersusControl/versus-incident/stargazers)  
   **Open-source incident management tool with multi-channel alerting**—supports Slack, Microsoft Teams, Telegram, Email, and Lark; compatible with any tool supporting webhook alerts. **Custom templates**: define alert messages using Go templates. **On-call integrations**: AWS Incident Manager and PagerDuty. **Configuration**: YAML-based with environment variables; Docker deployment in 60 seconds. **Best for**: DevOps teams wanting a self-hosted incident alerting tool with multi-channel notifications and on-call escalation.
 
 ### Additional Strong Open-Source Options
