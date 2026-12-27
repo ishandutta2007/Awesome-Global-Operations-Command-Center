@@ -1,6 +1,6 @@
 # Awesome-Global-Operations-Command-Center
 
-# Top Global Operations Command Center Ecosystem
+## Top Global Operations Command Center Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Situational Awareness, Incident Coordination & Self-Hosted Command Platforms*  
