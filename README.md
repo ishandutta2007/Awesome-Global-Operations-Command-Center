@@ -1,6 +1,12 @@
-# Awesome-Global-Operations-Command-Center
+![Awesome Global Operations Command Center](assets/banner.svg)
 
-## Top Global Operations Command Center Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a><a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌐 Awesome-Global-Operations-Command-Center
+
+## 🛰️ Top Global Operations Command Center Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Situational Awareness, Incident Coordination & Self-Hosted Command Platforms*  
@@ -14,51 +20,50 @@ This repository tracks notable **SaaS platforms** and **open-source projects** f
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
-## Table of Contents
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
+## 📋 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## SaaS/Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
 
-- **[Palantir Gotham](https://www.palantir.com/platforms/gotham/)**  
-  **Decision-making platform for AI-enabled operations**—integrates massive-scale data and deploys AI to warfighters, with a **live Common Operating Picture** combining all-domain historical data and streaming sensor views . **Mission planning**: AI-enabled structured workflows assemble and disseminate operational plans in doctrinal templates; AI surfaces dependencies and options based on live data . **Simulation**: evaluates courses of action—how long to move units, best extraction route given terrain, time to refuel and deploy air cover . **Continuous learning**: captures every decision and outcome, enabling after-action review and strategic effects analysis across operations . **Open and interoperable**: open APIs, open data formats, deployable cloud or on-premises . **Best for**: defense, intelligence, and national security organizations needing AI-enabled multi-domain operations planning.
+The **Critical Event Management (CEM)** software market is valued at approximately **$2.46 billion** (growing at ~14.6% CAGR), while the broader **Incident Response (IR)** market spans **$26.6 billion to $41.5 billion** globally. The sector is **heavily fragmented** rather than winner-take-all: physical security (PSIM, mass notification, fleet telemetry) and digital operations (ITSM, SIEM, on-call paging) remain split across specialized point solutions, though enterprise buyers are increasingly pushing for unified "single pane of glass" convergence.
 
-- **[ServiceNow Service Operations Workspace](https://www.servicenow.com/)**  
-  **Single pane of glass for on-call scheduling and major incident management**—eliminates disparate tools and spreadsheets, replacing third-party tools like PagerDuty for on-call and mobile/SMS escalations . **On-call scheduling**: intuitive UX to create, edit, manage schedules, members, notifications, conflicts, escalation triggers, and policies; notification preferences per schedule (weekend vs. weekday) with configurable attempts across email, voice, SMS, or Microsoft Teams . **Major Incident Management**: structured response processes powered by Playbooks, E2E visibility across impact and teams, conference calls or chat for mobilizing responders, and **automatic generation of post-incident reports** . **Now Assist**: generative AI for alert summarization, root cause analysis, self-healing recommendations, and post-incident summarization . **Best for**: IT and service operations teams already on ServiceNow wanting on-call and major incident management integrated into their platform—eliminating third-party tool costs.
+## ☁️ SaaS/Hosted Platforms
 
-- **[Datadog Incident Response](https://www.datadoghq.com/)**  
-  **FedRAMP High-certified incident response**—the **only incident response platform with FedRAMP High certification** at time of publication . **Paging**: Datadog On-Call supports layered schedules, escalation policies, overrides, and individual quiet hours; responders choose push, SMS, or voice and can acknowledge, escalate, or declare from phone . **Coordination**: declaring an incident opens the channel, pages responders, and starts the bridge in one step; assign roles, record severity, post updates from workspace or Slack/Teams . **Timeline**: records status changes, chat activity, bridge transcripts, and signals from connected systems for post-incident reviews and audits . **Automation**: Workflow Automation gathers context, runs approved remediation, creates tickets, notifies stakeholders . **Best for**: government agencies and enterprises needing incident response within a FedRAMP High-certified environment—keeping sensitive operational data inside the certified boundary.
+| Platform | Company Size (Market Cap / Revenue) | Starting Price | Free Tier / Trial Limit | Key Capabilities & Best For |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Gotham](https://www.palantir.com/platforms/gotham/)** | ~$500B market cap (~$8.5B TTM rev) | ~$100,000+/yr (enterprise/gov G-Cloud & core-based contracts) | 0-day public trial (scoped PoC/pilot for qualified defense/gov clients) | AI-enabled multi-domain operations planning, live Common Operating Picture, mission simulation, and after-action review. **Best for:** defense, intelligence, and national security. |
+| **[ServiceNow Service Operations Workspace](https://www.servicenow.com/)** | ~$81B–$84B market cap | ~$70/user/month (est. starting ITSM fulfiller tier) | 0-day commercial trial (free Personal Developer Instance for learning/testing) | Unified on-call scheduling, Major Incident Management, Playbooks, and Now Assist generative AI. **Best for:** IT and service operations teams already on ServiceNow. |
+| **[Datadog Incident Response](https://www.datadoghq.com/)** | ~$71B market cap (~$4.28B TTM rev) | $30/user/month (Incident Mgmt; +$20/user/mo On-Call) | 14-day free trial (free-forever tier: up to 5 hosts, 1-day retention, excludes Incident Mgmt) | FedRAMP High-certified incident response, layered on-call paging, Slack/Teams coordination, and automated timelines. **Best for:** government agencies and enterprises needing FedRAMP High. |
+| **[Hexagon](https://www.hexagon.com/)** | ~$27B–$28B market cap (~$5.5B TTM rev) | ~$10,000+/yr (enterprise control room quote-based) | 0-day public trial (guided demo/PoC via sales) | Centralized Control Room for real-time remote monitoring, fleet/machine management, and automated haulage workflows. **Best for:** large-scale agriculture and field operations. |
+| **[Samsara](https://www.samsara.com/)** | ~$25.1B–$25.4B market cap (~$1.97B TTM rev) | ~$27/vehicle/month (+$99–$179 hardware upfront, 3-yr contract) | 0-day free trial (sales-led demo only) | Connected Operations Cloud, Fuel Command Center, idling alerts, and truck navigation. **Best for:** fleet and logistics operators converting telemetry into cost savings. |
+| **[BlackBerry AtHoc Command Center](https://www.blackberry.com/us/en/products/athoc)** | ~$7.6B–$11B market cap (~$549M rev) | ~$5,000+/yr (enterprise/gov CEM quote-based) | 0-day free trial (demo via sales or AWS Marketplace) | FedRAMP Class D (High) certified live user location intelligence, geofencing, and auditable location history. **Best for:** government agencies and enterprises needing auditable personnel tracking. |
+| **[Everbridge 360 AI](https://www.everbridge.com/)** | ~$1.4B–$1.68B buyout valuation (~$449M rev; private) | ~$5,000/yr (small municipal/SMB starting; $50K–$240K+/yr enterprise) | 0-day free trial (no self-serve sandbox) | High Velocity Critical Event Management (CEM), 360 AI Advisor, Risk Stream, and Protective Intelligence across 45+ sources. **Best for:** end-to-end physical and digital CEM. |
+| **[Esri ArcGIS](https://www.esri.com/)** | ~$1.3B–$1.5B annual rev (private) | $100/yr (Personal Use); ~$110/user/yr (Viewer) / ~$760/user/yr (Creator) | 21-day free trial (includes 400 service credits and Creator/Mobile Worker/Viewer) | Geospatial situational awareness via ArcGIS Dashboards, Web AppBuilder, and Workforce field deployment. **Best for:** public safety, event security, and emergency management. |
+| **[PagerDuty Operations Cloud](https://www.pagerduty.com/)** | ~$1.1B–$1.3B market cap (~$493M–$496M rev) | $21/user/month (Professional, billed annually); $2,800/yr (Starter, up to 10 seats) | Free forever up to 5 users (1 on-call schedule, 1 escalation policy, 100 phone/SMS/mo) | AI-powered incident lifecycle orchestration, Scribe/SRE/Insights AI agents, and 700+ integrations. **Best for:** enterprises needing a centralized system of action. |
+| **[OnSolve One Call Now](https://www.onsolve.com/)** | Private (undisclosed rev/valuation) | $5/week (Unlimited, billed annually) or $0.05/credit (Pay-As-You-Go) | 7-day free trial (~25 trial credits, no credit card required) | Mass notification via email, SMS, and voice calls with compliance/audit tracking. **Best for:** organizations needing reliable multi-channel mass notification. |
 
-- **[PagerDuty Operations Cloud](https://www.pagerduty.com/)**  
-  **AI-powered platform orchestrating the entire incident lifecycle**—named a **Leader and Outperformer in the 2026 GigaOm Radar for IT Incident Response Platforms** for the fourth consecutive year, with the highest average score across key feature evaluations . **Incident lifecycle orchestration**: unifies detection, mobilization, response execution, and post-incident learning in a continuous workflow . **Collaborative response**: synchronizes communications across Slack and Teams with a unified incident timeline; **Scribe Agent** uses generative AI to transcribe incident calls and generate timelines in real time . **Mobile incident operations**: responders mobilize teams, execute playbooks, collaborate, and approve actions from mobile devices . **AI agents**: SRE, Scribe, Insights, and Shift agents automate coordination, reduce manual effort, and accelerate response . **Integrations**: 700+ integrations ingesting signals to orchestrate response across people, machines, and software . **Best for**: enterprises needing a centralized system of action for time-critical operational work—trusted by nearly half of the Fortune 500.
+## 🛠️ Open-Source GitHub Projects
 
-- **[Everbridge 360 AI](https://www.everbridge.com/)**  
-  **High Velocity Critical Event Management (CEM) platform**—unifies communications, real-time risk intelligence, and incident management with purpose-built AI . **360 AI Advisor**: natural language chat interface surfacing risks and impacts, explaining why each matters, and taking action on your behalf . **Risk Stream**: continuously identifies emerging threats worldwide, evaluates events against your people, assets, and locations, and transforms volumes of information into prioritized intelligence . **Protective Intelligence**: machine learning assesses severity across 45+ digital sources . **Prepare**: business continuity and IT disaster recovery planning with impact assessments, workflows, templates, and exercise management . **Bridge**: connects plans, impact assessments, dependency data, and resilience insights with intelligence, communications, and incident response . **Scale**: 7,300+ customers worldwide; instant multi-channel notifications . **Best for**: organizations needing end-to-end physical and digital critical event management with AI-driven risk intelligence.
+- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+  **Open-source AIOps and alert management platform**—correlates, deduplicates, and automates incident workflows across monitoring tools (Datadog, Prometheus, Sentry, PagerDuty) with a single-pane-of-glass UI and bi-directional integrations. **Best for:** DevOps and SRE teams wanting an open-source, AI-assisted alert and incident command center.
 
-- **[OnSolve One Call Now](https://www.onsolve.com/)**  
-  **Critical event management with AI-powered risk intelligence and mass communication**—sends billions of alerts each year for businesses, SMBs, and government . **Communication channels**: email, SMS, and voice calls for large-scale notifications; effective during outages and crises . **Strengths**: easy-to-use voice interface on mobile, reliable real-time notification execution, multiple user access, broad communication channel availability, security and tracking for compliance and audits . **Limitations**: text/character limits require splitting messages; mobile app dashboard can look clunky; minor delays with thousands of simultaneous users; limited message customization . **Best for**: organizations needing reliable mass notification across multiple channels during emergencies—accepting some UI and customization limitations.
+- **[Traccar](https://github.com/traccar/traccar)** [![GitHub stars](https://img.shields.io/github/stars/traccar/traccar?style=social&color=white)](https://github.com/traccar/traccar/stargazers)  
+  **Open-source GPS tracking and fleet situational awareness system**—supports 200+ GPS protocols and 2,000+ hardware models with real-time live tracking, geofencing, driver behavior alerts, and detailed operational reporting. **Best for:** fleet operators and field-operations teams needing self-hosted real-time location intelligence.
 
-- **[BlackBerry AtHoc Command Center](https://www.blackberry.com/us/en/products/athoc)**  
-  **Live coordination and after-action review in one workspace**—combines Dashboard, User Location Intelligence, and Geofence with live search and filtering . **Live User Layer**: displays personnel alongside alerts, events, and geofences; search/filter by distribution list or organization; user cards show location, recency, and contact methods; distinguishes live from last-known position . **Location History**: separate module for retrospective review—search by geofence, distribution list, and date range; displays dwelling records, entry/exit times, and time-based location trails; missing data remains visible as gaps, never inferred . **Security**: role-based permissions for live and historical views; activity logged for auditing; operates within **FedRAMP Class D (High) Certification**—the only CEM platform certified at this level . **Best for**: government agencies and enterprises needing live personnel tracking with auditable after-action review—accepting cloud-only availability for Command Center.
+- **[Netflix Dispatch](https://github.com/Netflix/dispatch)** [![GitHub stars](https://img.shields.io/github/stars/Netflix/dispatch?style=social&color=white)](https://github.com/Netflix/dispatch/stargazers)  
+  **Open-source crisis and incident management orchestration framework**—automates incident declaration, war-room creation (Slack, Zoom, Google Docs, Jira), role assignment, and post-incident review tracking. **Best for:** security and engineering teams wanting automated, structured incident coordination at scale.
 
-- **[Esri ArcGIS](https://www.esri.com/)**  
-  **Geospatial platform for real-time situational awareness**—**ArcGIS Dashboards** and **Web AppBuilder** provide common operational pictures; **ArcGIS Workforce** enables field deployment and two-way communication . **Real-world result**: San Antonio's NCAA Final Four security used ArcGIS Workforce for field deployment and Dashboards for operations centers—tracking officer locations via GPS, reporting incidents with photos, and monitoring calls for service . **Common operational picture**: officers on foot had detailed maps of venues and schedules; operations centers tracked all personnel and incidents in real time; dashboards provided tactical views of people, services, assets, and events . **Best for**: public safety, event security, and emergency management organizations needing geospatial situational awareness—accepting Esri's commercial licensing.
+- **[Alerta](https://github.com/alerta/alerta)** [![GitHub stars](https://img.shields.io/github/stars/alerta/alerta?style=social&color=white)](https://github.com/alerta/alerta/stargazers)  
+  **Open-source monitoring and alert consolidation system**—aggregates, deduplicates, and visualizes alerts from multiple sources in a unified command console with REST API, webhooks, and plugin support. **Best for:** operations centers needing a lightweight, centralized alert dashboard.
 
-- **[Hexagon](https://www.hexagon.com/)**  
-  **Real-time remote monitoring with Control Room**—centralized control system monitoring harvesting and transportation operations in the field . **Capabilities**: automated workflows and optimized haulage to reduce emissions and climate risk; synchronized transport and cutting operations; information management for machines and fleets; command centers receiving real-time operational information . **Best for**: large-scale agriculture and field operations needing centralized real-time monitoring and logistics optimization.
-
-- **[Samsara](https://www.samsara.com/)**  
-  **Connected Operations Cloud for fleet and industrial operations**—**Fuel Command Center** consolidates fuel spend into one dashboard with opportunities ranked by dollars at stake; analyzes idling, out-of-network fueling, and potential fraud; enables one-click actions like in-cab idling alerts . **Fuel is up to 40% of fleet operational budget**—Samsara estimates $2B+ wasted in six months among US customers . **Truck Navigation**: plans cheapest fuel stop on route before truck leaves depot . **Best for**: fleet and logistics operators wanting to convert telemetry insights into immediate cost-saving actions.
-
-## Open-Source GitHub Projects
-
-- **[COMPACT](https://github.com/)**  
-  **Open-source, browser-based, API-driven research platform for Common Operational Picture (COP) analysis**—supports kinetic and nonkinetic military operations, crisis management, CBRN, and geospatial decision support . **Unified scenario object model**: represents military, CBRN, SAR, crisis-management, POI, and GIS objects in a common structure . **Programmatic access**: REST API for automated creation, update, retrieval, and deletion of scenarios and objects . **GIS layer integration**: raster and vector layers, WMS-compliant services, KML, GeoJSON, TopoJSON, MVT . **Terrain-based analysis**: line-of-sight, flood-zone delimitation, terrain-profile, distance, and area tools . **Embeddable views**: scenario-specific COP views can be embedded into external dashboards . **Deployment**: cloud or local disconnected environments . **Best for**: researchers, military trainers, and crisis-management teams needing a configurable, open COP platform for multi-domain situational awareness—accepting research-software maturity rather than enterprise polish.
-
-- **[Versus Incident](https://github.com/VersusControl/versus-incident)**  
-  **Open-source incident management tool with multi-channel alerting**—supports Slack, Microsoft Teams, Telegram, Email, and Lark; compatible with any tool supporting webhook alerts . **Custom templates**: define alert messages using Go templates . **On-call integrations**: AWS Incident Manager and PagerDuty . **Configuration**: YAML-based with environment variables; Docker deployment in 60 seconds . **On-call wait minutes**: set minutes to wait for acknowledgment before triggering on-call—0 triggers immediately . **Best for**: DevOps teams wanting a self-hosted incident alerting tool with multi-channel notifications and on-call escalation—accepting that it is alerting-focused, not a full command center platform.
+- **[Versus Incident](https://github.com/VersusControl/versus-incident)** [![GitHub stars](https://img.shields.io/github/stars/VersusControl/versus-incident?style=social&color=white)](https://github.com/VersusControl/versus-incident/stargazers)  
+  **Open-source incident management tool with multi-channel alerting**—supports Slack, Microsoft Teams, Telegram, Email, and Lark; compatible with any tool supporting webhook alerts. **Custom templates**: define alert messages using Go templates. **On-call integrations**: AWS Incident Manager and PagerDuty. **Configuration**: YAML-based with environment variables; Docker deployment in 60 seconds. **Best for**: DevOps teams wanting a self-hosted incident alerting tool with multi-channel notifications and on-call escalation.
 
 ### Additional Strong Open-Source Options
 
@@ -67,7 +72,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 **Frameworks for building custom systems**: For **geospatial COP construction and analysis**, **COMPACT** provides a browser-based platform with REST API, GIS layers, and terrain tools—accepting research-software maturity . For **incident alerting with multi-channel notifications**, **Versus Incident** provides Slack/Teams/Telegram/Email/Lark alerts with AWS Incident Manager and PagerDuty on-call integration . For **fleet telematics**, the **Fleet Management System** provides OBD-II/CAN bus/GPS collection with DTC analysis and geofence alerts . **No open-source project matches Palantir Gotham's AI-enabled multi-domain mission planning**, **Everbridge 360 AI's risk intelligence evaluation against people/assets/locations**, or **BlackBerry AtHoc's FedRAMP High-certified live personnel tracking with auditable location history** .
 
-## How to Contribute
+## 🤝 How to Contribute
 
 1. Fork the repo.
 2. Add/edit entries in `README.md` (follow existing format).
@@ -76,7 +81,19 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 Star the repo if you find it useful!
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Global-Operations-Command-Center&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Global-Operations-Command-Center&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome-Global-Operations-Command-Center**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing new platforms or open-source projects
+- 📣 **Sharing** it with your team or operations community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing curation and maintenance
+
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - **Command center scope varies dramatically**: Palantir Gotham is a **defense/intelligence operations platform** for multi-domain mission planning . Everbridge and OnSolve are **critical event management** platforms for physical threats and mass notification . ServiceNow, Datadog, and PagerDuty are **IT incident response** platforms . Esri ArcGIS is a **geospatial situational awareness** platform . Hexagon and Samsara are **field/fleet operations** platforms . These solve different problems and are not interchangeable.
